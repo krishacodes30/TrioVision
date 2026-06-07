@@ -1,5 +1,5 @@
 # 🚀 HyperReview AI
-<img width="1118" height="1600" alt="WhatsApp Image 2026-06-07 at 20 36 50" src="[https://github.com/user-attachments/assets/fa1506bc-5d34-466d-b3c6-14804d2bfb2a](https://github.com/krishacodes30/TrioVision/blob/main/Full_Architecture_Diagram.png)" />
+<img width="1118" height="1600" alt="WhatsApp Image 2026-06-07 at 20 36 50" src="https://github.com/krishacodes30/TrioVision/blob/main/Full_Architecture_Diagram.png" />
 
 
 video =https://youtu.be/l7C3MihhA_Y
